@@ -33,7 +33,7 @@ export default function Header() {
           ))}
         </nav>
       </div>
-      <div className="md:hidden max-w-screen-xl mx-auto flex items-center justify-center">
+      <div className="md:hidden max-w-7xl mx-auto flex items-center justify-center">
         <div className="flex items-center">
           <a href="#inicio">
             <Image

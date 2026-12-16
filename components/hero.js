@@ -10,8 +10,9 @@ export default function Hero() {
         <Image
           src="/images/tutti-veloci-logo.png"
           alt="Tutti Veloci"
-          layout="fill"
-          objectFit="contain"
+          fill
+          sizes="(min-width: 1024px) 50vw, 75vw"
+          className="object-contain"
           priority
         />
       </div>
