@@ -29,6 +29,8 @@ export default function AboutPage() {
         src="/critter.svg"
         width={476}
         height={297.17}
+        className="mx-auto"
+        loading="eager"
       />
     </div>
   );
